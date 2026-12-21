@@ -4,7 +4,7 @@
 max_concurrency = 8
 timeout = 20
 accept = [200, 206, 429, 403]
-exclude_mail = true
+include_mail = false
 
 # If specific domains are flaky or block automated checks, add them here:
 # exclude = [
